@@ -1860,5 +1860,59 @@
     "hook": "Earth has about 500,000 detectable earthquakes a year, and only 100 do damage.",
     "body": "About 100,000 are strong enough for people to feel. The rest are too weak, or too far from anyone, to break a thing, so the ground is always shaking and almost never matters.",
     "source": "'It is estimated that there are 500,000 detectable earthquakes in the world each year. 100,000 of those can be felt, and 100 of them cause damage.' USGS Cool Earthquake Facts, usgs.gov/programs/earthquake-hazards/cool-earthquake-facts"
+  },
+  {
+    "id": "sp-sun-black-hole",
+    "topic": "space",
+    "visual": "star",
+    "type": "predict",
+    "prompt": "Swap the Sun for a black hole of exactly the same mass. What happens to Earth's orbit?",
+    "options": [
+      "Earth spirals in within days",
+      "Earth is flung out into space",
+      "Earth keeps orbiting as before"
+    ],
+    "correctIndex": 2,
+    "reveal": {},
+    "kicker": "Nothing changes about the orbit. Gravity depends only on mass and distance, and both stay the same. It would just be very cold and dark.",
+    "source": "'If you replaced the Sun with a black hole of the same mass, the solar system would get a lot colder, but the planets would stay in their orbits.' NASA Science, Black Holes, science.nasa.gov/universe/black-holes/"
+  },
+  {
+    "id": "sp-more-planets",
+    "topic": "space",
+    "visual": "planet-rings",
+    "type": "concept",
+    "hook": "The Milky Way has more planets than stars.",
+    "body": "NASA's Kepler survey showed planets outnumber stars, which means many stars carry several. With more than 100 billion stars, that points to trillions of planets, most still undiscovered.",
+    "source": "'We know from NASA's Kepler Space Telescope that there are more planets than stars in the galaxy.' 'Hidden inside our own galaxy are trillions of planets, most waiting to be found.' NASA Science, Exoplanet Facts, science.nasa.gov/exoplanets/facts/. 'Our Milky Way alone contains more than 100 billion' stars, science.nasa.gov/universe/stars/"
+  },
+  {
+    "id": "sp-jupiter-mass",
+    "topic": "space",
+    "visual": "planet-rings",
+    "type": "predict",
+    "prompt": "Add up every other planet, moon and asteroid in the solar system. How does Jupiter compare?",
+    "options": [
+      "Jupiter is about a tenth of the total",
+      "Jupiter is about equal to the total",
+      "Jupiter is more than twice the total"
+    ],
+    "correctIndex": 2,
+    "reveal": {
+      "animation": "countUp",
+      "value": 2,
+      "unit": "x the rest, combined"
+    },
+    "kicker": "More than twice as much. Jupiter grabbed most of the material left over after the Sun formed, so the rest of the solar system is the leftovers of the leftovers.",
+    "source": "'Jupiter took most of the mass left over after the formation of the Sun, ending up with more than twice the combined material' of the other bodies in the solar system. NASA Science, Jupiter Facts, science.nasa.gov/jupiter/jupiter-facts/"
+  },
+  {
+    "id": "sp-asteroid-belt-light",
+    "topic": "space",
+    "visual": "layers",
+    "type": "concept",
+    "hook": "The asteroid belt holds millions of rocks, and all of them together weigh less than our Moon.",
+    "body": "Estimates run from 1.1 to 1.9 million asteroids wider than 1 km, plus millions smaller. Most are small, and mass falls off steeply with size, so the total stays below the Moon's. The belt is a thin scatter, not a wrecked planet.",
+    "source": "'The total mass of all the asteroids combined is less than that of Earth's Moon.' 'The belt is estimated to contain between 1.1 and 1.9 million asteroids larger than 1 kilometer' and millions of smaller ones. NASA Science, Asteroids Facts, science.nasa.gov/solar-system/asteroids/facts/"
   }
 ]
