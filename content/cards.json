@@ -1914,5 +1914,63 @@
     "hook": "The asteroid belt holds millions of rocks, and all of them together weigh less than our Moon.",
     "body": "Estimates run from 1.1 to 1.9 million asteroids wider than 1 km, plus millions smaller. Most are small, and mass falls off steeply with size, so the total stays below the Moon's. The belt is a thin scatter, not a wrecked planet.",
     "source": "'The total mass of all the asteroids combined is less than that of Earth's Moon.' 'The belt is estimated to contain between 1.1 and 1.9 million asteroids larger than 1 kilometer' and millions of smaller ones. NASA Science, Asteroids Facts, science.nasa.gov/solar-system/asteroids/facts/"
+  },
+  {
+    "id": "li-prochlorococcus",
+    "topic": "life",
+    "visual": "leaf",
+    "type": "predict",
+    "prompt": "The smallest photosynthetic organism on Earth is a single bacterium. How much of the biosphere's oxygen can it make?",
+    "options": [
+      "Almost none, plants make it all",
+      "About 5%",
+      "Up to 20%"
+    ],
+    "correctIndex": 2,
+    "reveal": {
+      "animation": "countUp",
+      "value": 20,
+      "unit": "% of the biosphere's oxygen, at most"
+    },
+    "kicker": "Up to 20%. Photosynthesis releases oxygen however small the cell, so a speck called Prochlorococcus adds up across the sunlit ocean.",
+    "source": "\"One particular species, Prochlorococcus, is the smallest photosynthetic organism on Earth.\" \"But this little bacteria produces up to 20% of the oxygen in our entire biosphere.\" NOAA National Ocean Service, oceanservice.noaa.gov/facts/ocean-oxygen.html"
+  },
+  {
+    "id": "li-twilight-glow",
+    "topic": "life",
+    "visual": "droplet",
+    "type": "predict",
+    "prompt": "Between 200 and 1,000 meters down, sunlight is nearly gone. What share of the animals there make their own light?",
+    "options": [
+      "About 1 in 100",
+      "About 1 in 5",
+      "About 4 in 5"
+    ],
+    "correctIndex": 2,
+    "reveal": {
+      "animation": "countUp",
+      "value": 80,
+      "unit": "% of animals at 200 to 1,000 m"
+    },
+    "kicker": "About 80%. Each one runs a reaction between an enzyme and a substrate that gives off light, which may be a survival edge in the dark.",
+    "source": "\"80 percent of the animals that live between 200 and 1,000 meters\" are bioluminescent; \"All bioluminescent organisms use a reaction between an enzyme and a substrate to make light.\" NOAA Ocean Exploration, oceanexplorer.noaa.gov/ocean-fact/bioluminescence/"
+  },
+  {
+    "id": "li-tubeworm-gutless",
+    "topic": "life",
+    "visual": "cell",
+    "type": "concept",
+    "hook": "A vent tubeworm has no mouth, no gut and no anus.",
+    "body": "It is fed from inside. An organ called the trophosome holds billions of bacteria that turn chemicals from vent water into sugar, using chemical energy instead of sunlight. Explorers first saw such a food web at Galapagos vents in 1977.",
+    "source": "\"Tubeworms do not have a mouth, gut, or anus.\" \"It is estimated that one tubeworm is host to billions of these chemosynthetic bacteria.\" NOAA Ocean Exploration, oceanexplorer.noaa.gov/wp-content/uploads/2025/04/vent-food-web.pdf; chemosynthesis fact sheet, oceanexplorer.noaa.gov/wp-content/uploads/2023/02/chemosynthesis-fact-sheet.pdf"
+  },
+  {
+    "id": "li-milky-sea",
+    "topic": "life",
+    "visual": "spiral",
+    "type": "concept",
+    "hook": "Satellites have photographed the ocean glowing at night.",
+    "body": "In a milky sea, luminous bacteria surge alongside certain algae and stay lit for days to weeks. One event in 2019 covered about 100,000 square kilometers, roughly the area of Iceland, and lasted from late July into early September. Sailors have described these glowing seas since the 1600s.",
+    "source": "\"At its largest extent, the milky sea event spanned 100,000 square kilometers\"; \"the bacteria in milky seas can stay lit for days to weeks\"; \"Sailors have sporadically encountered this phenomenon since at least the 1600s.\" NASA Earth Observatory, science.nasa.gov/earth/earth-observatory/hunting-milky-seas-by-satellite-149017/"
   }
 ]
