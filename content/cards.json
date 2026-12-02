@@ -1972,5 +1972,83 @@
     "hook": "Satellites have photographed the ocean glowing at night.",
     "body": "In a milky sea, luminous bacteria surge alongside certain algae and stay lit for days to weeks. One event in 2019 covered about 100,000 square kilometers, roughly the area of Iceland, and lasted from late July into early September. Sailors have described these glowing seas since the 1600s.",
     "source": "\"At its largest extent, the milky sea event spanned 100,000 square kilometers\"; \"the bacteria in milky seas can stay lit for days to weeks\"; \"Sailors have sporadically encountered this phenomenon since at least the 1600s.\" NASA Earth Observatory, science.nasa.gov/earth/earth-observatory/hunting-milky-seas-by-satellite-149017/"
+  },
+  {
+    "id": "ea-coldest-place",
+    "topic": "earth",
+    "visual": "thermometer",
+    "type": "predict",
+    "prompt": "Where is the coldest place anywhere in the Earth system?",
+    "options": [
+      "The Antarctic ice plateau",
+      "The top of the troposphere, where jets cruise",
+      "The top of the mesosphere, about 80 km up"
+    ],
+    "correctIndex": 2,
+    "reveal": {
+      "animation": "countUp",
+      "value": 85,
+      "unit": "°C below zero, on average"
+    },
+    "kicker": "The stratosphere warms with height because ozone absorbs ultraviolet light. Above it, the mesosphere cools with every kilometer, and its top averages about minus 85°C. The little water vapor there freezes into noctilucent clouds, the highest clouds on Earth.",
+    "source": "\"Because of that UV radiation, the higher up you go into the stratosphere, the warmer temperatures become.\" \"The top of this layer is the coldest place found within the Earth system,\" \"with an average temperature of about minus 85 degrees Celsius.\" NASA Science, science.nasa.gov/earth/earth-atmosphere/earths-atmosphere-a-multi-layered-cake/"
+  },
+  {
+    "id": "ea-rogue-wave",
+    "topic": "earth",
+    "visual": "waves",
+    "type": "predict",
+    "prompt": "Sailors' tales of freak waves were treated as folklore for centuries. What makes a wave officially rogue?",
+    "options": [
+      "It stands taller than 30 meters",
+      "It is more than twice the size of the waves around it",
+      "It arrives out of a dead calm"
+    ],
+    "correctIndex": 1,
+    "reveal": {
+      "animation": "countUp",
+      "value": 2,
+      "unit": "× its neighbors"
+    },
+    "kicker": "Size is relative. Swells travel at different speeds and directions, so now and then their crests line up and stack. Waves running against a current, such as the Gulf Stream, can also bunch together. NOAA notes one 18-meter wave off South Carolina in only 15-knot winds.",
+    "source": "\"Rogues, called 'extreme storm waves' by scientists, are those waves which are greater than twice the size of surrounding waves.\" \"Extreme waves often form because swells, while traveling across the ocean, do so at different speeds and directions.\" NOAA National Ocean Service, oceanservice.noaa.gov/facts/roguewaves.html"
+  },
+  {
+    "id": "ea-kelvin-wave",
+    "topic": "earth",
+    "visual": "waves",
+    "type": "concept",
+    "hook": "A wave thousands of miles long raises the Pacific by only a foot.",
+    "body": "A Kelvin wave is a slow bulge of warm water, raising sea level by about 6 to 12 inches, and it crawls east at 5 to 10 miles per hour. The trip across the Pacific takes two to three months. Underneath, it pushes the cooler thermocline down, so the surface warms, and El Niño years bring several of them.",
+    "source": "\"Kelvin waves are slow-moving, relatively flat, warm water waves that stretch thousands of miles across the Pacific Ocean.\" \"Kelvin waves move slowly, at about five to ten miles per hour.\" \"These waves also temporarily raise sea level, by about 6 to 12 inches or more.\" NOAA National Ocean Service, oceanservice.noaa.gov/facts/kelvin-waves.html"
+  },
+  {
+    "id": "ea-underwater-waterfall",
+    "topic": "earth",
+    "visual": "droplet",
+    "type": "predict",
+    "prompt": "Where is the largest waterfall on Earth?",
+    "options": [
+      "Niagara Falls",
+      "Angel Falls, Venezuela",
+      "Under the sea, between Iceland and Greenland"
+    ],
+    "correctIndex": 2,
+    "reveal": {
+      "animation": "countUp",
+      "value": 10000,
+      "unit": "feet of plunge, underwater"
+    },
+    "kicker": "In the Denmark Strait, cold salty water from the Nordic Seas meets warmer water from the Irminger Sea. The cold water is denser, so it sinks and pours down the seafloor drop in an undersea cataract, moving over 123 million cubic feet of water per second.",
+    "source": "\"The world's largest waterfall is in the ocean beneath the Denmark Strait.\" \"The cold, dense water quickly sinks below the warmer water.\" The cataracts \"plunge to a depth of 10,000 feet.\" Flow \"estimated at well over 123 million cubic feet per second.\" NOAA National Ocean Service, oceanservice.noaa.gov/facts/largest-waterfall.html"
+  },
+  {
+    "id": "ea-land-rebound",
+    "topic": "earth",
+    "visual": "mountain",
+    "type": "concept",
+    "hook": "The ice age ended, but the land is still springing back.",
+    "body": "Ice-age glaciers were heavy enough to push the crust down, and the ground just beyond their edge bulged up. Now the ice is gone, so the pressed land slowly rises while the bulge slowly collapses. North America is still rising where the ice sat, and the U.S. East Coast and Great Lakes regions are still sinking.",
+    "source": "\"Glacial isostatic adjustment is the ongoing movement of land once burdened by ice-age glaciers.\" \"North America is still rising where the massive layers of ice pushed it down.\" \"Even the strongest materials (including the Earth's crust) move, or deform, when enough pressure is applied.\" NOAA National Ocean Service, oceanservice.noaa.gov/facts/glacial-adjustment.html"
   }
 ]
