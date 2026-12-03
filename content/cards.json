@@ -2050,5 +2050,76 @@
     "hook": "The ice age ended, but the land is still springing back.",
     "body": "Ice-age glaciers were heavy enough to push the crust down, and the ground just beyond their edge bulged up. Now the ice is gone, so the pressed land slowly rises while the bulge slowly collapses. North America is still rising where the ice sat, and the U.S. East Coast and Great Lakes regions are still sinking.",
     "source": "\"Glacial isostatic adjustment is the ongoing movement of land once burdened by ice-age glaciers.\" \"North America is still rising where the massive layers of ice pushed it down.\" \"Even the strongest materials (including the Earth's crust) move, or deform, when enough pressure is applied.\" NOAA National Ocean Service, oceanservice.noaa.gov/facts/glacial-adjustment.html"
+  },
+  {
+    "id": "sp-iron-end",
+    "topic": "space",
+    "visual": "core",
+    "type": "concept",
+    "hook": "A giant star's last fuel is iron, and burning it costs energy instead of making it.",
+    "body": "A massive star fuses heavier and heavier elements, each stage buying less time. Silicon to iron lasts days. Fusing iron takes energy in rather than giving it out, so nothing holds the core up. It collapses, rebounds, and the shock wave becomes a supernova.",
+    "source": "\"For the largest stars, this chain continues until silicon fuses into iron.\" \"By the time silicon fuses into iron, the star runs out of fuel in a matter of days.\" \"The next step would be fusing iron into some heavier element but doing so requires energy instead of releasing it.\" \"The result is a huge explosion called a supernova.\" NASA Science, Stars, science.nasa.gov/universe/stars/"
+  },
+  {
+    "id": "sp-sun-fate",
+    "topic": "space",
+    "visual": "sun",
+    "type": "predict",
+    "prompt": "At the end of its life, what will the Sun become?",
+    "options": [
+      "A supernova",
+      "A black hole",
+      "A white dwarf"
+    ],
+    "correctIndex": 2,
+    "reveal": {
+      "animation": "countUp",
+      "value": 1,
+      "unit": "Earth across"
+    },
+    "kicker": "The Sun is too light for either. It will swell into a red giant, then its outer layers blow away as a planetary nebula. What remains is a white dwarf, about Earth-size but hundreds of thousands of times more massive. NASA ties neutron stars to stars 8 to 20 times the Sun's mass, and black holes to heavier ones.",
+    "source": "\"In about 10 billion years, after its time as a red giant, the Sun will become a white dwarf.\" \"Eventually, all of its outer layers blow away, creating an expanding cloud of dust and gas called a planetary nebula.\" White dwarf is \"usually Earth-size but hundreds of thousands of times more massive.\" Neutron stars form from \"a main sequence star with between about eight and 20 times the Sun's mass.\" \"Heavier stars produce stellar-mass black holes.\" NASA Science, Types of Stars, science.nasa.gov/universe/stars/types/"
+  },
+  {
+    "id": "sp-galactic-year",
+    "topic": "space",
+    "visual": "spiral",
+    "type": "predict",
+    "prompt": "The Sun circles the center of the Milky Way. How long does one lap take?",
+    "options": [
+      "About 2 million years",
+      "About 240 million years",
+      "About 4 billion years"
+    ],
+    "correctIndex": 1,
+    "reveal": {
+      "animation": "countUp",
+      "value": 240,
+      "unit": "million years per lap"
+    },
+    "kicker": "The galaxy's disk spans more than 100,000 light-years, so even at high speed one orbit is vast. The Sun is about 4.6 billion years old, which makes fewer than 20 laps so far.",
+    "source": "\"Our solar system takes about 240 million years to orbit the Milky Way just once.\" \"It's a spiral galaxy with a disk of stars spanning more than 100,000 light-years.\" NASA Science, Galaxies, science.nasa.gov/universe/galaxies/. Sun formed about 4.6 billion years ago: NASA Science, Sun Facts, science.nasa.gov/sun/facts/"
+  },
+  {
+    "id": "sp-sun-pole-flip",
+    "topic": "space",
+    "visual": "sun",
+    "type": "concept",
+    "hook": "The Sun's north and south magnetic poles swap places about every 11 years.",
+    "body": "The Sun is not solid, so different parts rotate at different rates, and its magnetic field pokes out through the surface as sunspots. Over each cycle the Sun's atmosphere swings from quiet and calm to violently active, and the poles trade polarity.",
+    "source": "\"Approximately every 11 years, the Sun's geographic poles change their magnetic polarity.\" \"During this cycle, the Sun's photosphere, chromosphere, and corona change from quiet and calm to violently active.\" \"Since the Sun is not solid, different parts rotate at different rates.\" \"Sunspots are created where bits of the Sun's magnetic field poke out from the interior into the Sun's atmosphere.\" NASA Science, Sun Facts, science.nasa.gov/sun/facts/"
+  },
+  {
+    "id": "sp-scale-sun",
+    "topic": "space",
+    "type": "interactive",
+    "question": "The Sun is about 100 times wider than Earth. Zoom out from Earth to see it.",
+    "widget": "scaleZoom",
+    "params": {
+      "minExp": 6.8,
+      "maxExp": 9.4,
+      "startExp": 7.1
+    },
+    "source": "Earth diameter 1.27×10^7 m; Sun diameter about 1.4 million km (1.4×10^9 m), \"about 100 times wider than Earth.\" NASA Science, Sun Facts, science.nasa.gov/sun/facts/"
   }
 ]
