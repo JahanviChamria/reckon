@@ -2121,5 +2121,23 @@
       "startExp": 7.1
     },
     "source": "Earth diameter 1.27×10^7 m; Sun diameter about 1.4 million km (1.4×10^9 m), \"about 100 times wider than Earth.\" NASA Science, Sun Facts, science.nasa.gov/sun/facts/"
+  },
+  {
+    "id": "ph-proton-mass",
+    "topic": "physics",
+    "visual": "atom",
+    "type": "concept",
+    "hook": "Most of your mass is not made of anything that has mass.",
+    "body": "A proton is far heavier than the three quarks inside it. Lattice calculations find only about 9% of its mass comes from the quark masses themselves. The rest is energy: quarks racing around (33%), the gluon field binding them (37%) and a quantum quirk of that field (23%). Since mass is energy divided by c squared, that energy weighs.",
+    "source": "Yang et al. (chiQCD), Proton Mass Decomposition from the QCD Energy Momentum Tensor, arXiv:1808.08677 (Phys. Rev. Lett. 121, 212001): quark energy 33%, glue field energy 37%, trace anomaly 23%, quark condensate 9%."
+  },
+  {
+    "id": "ph-erase-cost",
+    "topic": "physics",
+    "visual": "thermometer",
+    "type": "concept",
+    "hook": "Deleting a bit has a minimum price in heat. Saving one does not.",
+    "body": "Erasing a bit throws away one of two possible states, and that lost information must show up as entropy. So at least kT ln 2 of work is dissipated as heat, about 3×10^-21 joules at room temperature. A 2014 experiment with a trapped particle confirmed it, and found manipulations that erase nothing can be done with no such cost.",
+    "source": "Jun, Gavrilov, Bechhoefer, Phys. Rev. Lett. 113, 190601 (2014), arXiv:1408.5089. Landauer 1961. kT ln2 at 300 K = 2.87×10^-21 J."
   }
 ]
