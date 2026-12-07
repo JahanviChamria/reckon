@@ -2139,5 +2139,75 @@
     "hook": "Deleting a bit has a minimum price in heat. Saving one does not.",
     "body": "Erasing a bit throws away one of two possible states, and that lost information must show up as entropy. So at least kT ln 2 of work is dissipated as heat, about 3×10^-21 joules at room temperature. A 2014 experiment with a trapped particle confirmed it, and found manipulations that erase nothing can be done with no such cost.",
     "source": "Jun, Gavrilov, Bechhoefer, Phys. Rev. Lett. 113, 190601 (2014), arXiv:1408.5089. Landauer 1961. kT ln2 at 300 K = 2.87×10^-21 J."
+  },
+  {
+    "id": "li-greenland-shark-age",
+    "topic": "life",
+    "visual": "snowflake",
+    "type": "concept",
+    "hook": "A Greenland shark's age is read from its eyes.",
+    "body": "The shark has no fin spines and no hard tissue, so there are no growth rings to count. Proteins in the eye form before birth and never break down, so carbon-dating them gives an age. The largest shark measured came out between 272 and 512 years old. One theory credits a slow metabolism in cold, deep water.",
+    "source": "\"Inside the shark's eyes, there are proteins that are formed before birth and do not degrade with age\"; \"The largest shark they found, a 5-meter female, was between 272 and 512 years old according to their estimates.\" NOAA National Ocean Service, oceanservice.noaa.gov/facts/greenland-shark.html"
+  },
+  {
+    "id": "li-whale-fall",
+    "topic": "life",
+    "visual": "cell",
+    "type": "concept",
+    "hook": "A single dead whale can feed a deep-sea ecosystem for decades.",
+    "body": "Scavengers strip the soft tissue in months. Then the bones rot and release sulfides, and microbes live off the chemical reactions, becoming the base of a food web with no sunlight. The skeleton can support rich communities for years to decades.",
+    "source": "\"The whale skeleton can support rich communities for years to decades, both as a hard substrate ... and as a source of sulfides from the decay of organic compounds of whale bones. Microbes live off of the energy released from these chemical reactions and form the basis of ecosystems for as long as the food source lasts.\" NOAA National Ocean Service, oceanservice.noaa.gov/facts/whale-fall.html"
+  },
+  {
+    "id": "li-glass-sponge-reef",
+    "topic": "life",
+    "visual": "waves",
+    "type": "predict",
+    "prompt": "Reefs built by glass sponges were thought to have died out about 40 million years ago. What did Canadian scientists find off British Columbia in 1987?",
+    "options": [
+      "More giant fossil cliffs",
+      "Living reefs about 9,000 years old",
+      "A few lone surviving sponges"
+    ],
+    "correctIndex": 1,
+    "reveal": {
+      "animation": "countUp",
+      "value": 9000,
+      "unit": "years old, and still alive"
+    },
+    "kicker": "Living reefs about 9,000 years old. Glass sponges grow skeletons from silica, and these reefs on British Columbia's northern coast are the only ones of their kind known to exist.",
+    "source": "\"Glass sponge reefs were thought to have gone extinct about 40 million years ago ... In 1987, however, a team of Canadian scientists discovered 9,000-year-old living glass sponge reefs on British Columbia's northern coast. To date, these are the only such reefs known to exist.\" NOAA National Ocean Service, oceanservice.noaa.gov/facts/glass-sponge.html"
+  },
+  {
+    "id": "li-marine-snow",
+    "topic": "life",
+    "visual": "droplet",
+    "type": "predict",
+    "prompt": "Dead plankton, waste and dust sink through the open ocean as flakes of marine snow. How long can one flake take to reach the seafloor?",
+    "options": [
+      "Minutes",
+      "A few hours",
+      "Weeks"
+    ],
+    "correctIndex": 2,
+    "reveal": {},
+    "kicker": "Weeks. Flakes of dead matter grow as they fall, some reaching several centimeters across, and they feed deep-sea animals. What is left becomes ooze on about three quarters of the deep floor.",
+    "source": "\"Some flakes fall for weeks before finally reaching the ocean floor.\" \"The 'snowflakes' grow as they fall, some reaching several centimeters in diameter.\" \"About three-quarters of the deep ocean floor is covered in this thick, smooth ooze. The ooze collects as much as six meters every million years.\" NOAA National Ocean Service, oceanservice.noaa.gov/facts/marinesnow.html"
+  },
+  {
+    "id": "li-horseshoe-blood",
+    "topic": "life",
+    "visual": "heart",
+    "type": "predict",
+    "prompt": "Horseshoe crab blood is blue and copper-based. Labs use it to test vaccines and drugs for contamination. What does it do?",
+    "options": [
+      "Kills bacteria on contact",
+      "Glows when germs are present",
+      "Clots when it meets bacterial toxins"
+    ],
+    "correctIndex": 2,
+    "reveal": {},
+    "kicker": "It clots when it meets bacterial toxins. A clot in the test tube means contamination, so the crab's blood works as a germ detector. Crabs are bled of about a third of their blood and returned to the beach.",
+    "source": "\"Because their blue, copper-based blood quickly clots in the presence of bacterial toxins, medical researchers use it to test intravenous drugs, vaccines, and medical devices, ensuring that they are free of bacterial contamination.\" \"...'bled' of about one-third of their blood, then returned to the beach relatively unharmed.\" NOAA National Ocean Service, oceanservice.noaa.gov/facts/horseshoe-crab.html"
   }
 ]
