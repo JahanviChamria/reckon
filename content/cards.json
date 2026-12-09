@@ -2209,5 +2209,14 @@
     "reveal": {},
     "kicker": "It clots when it meets bacterial toxins. A clot in the test tube means contamination, so the crab's blood works as a germ detector. Crabs are bled of about a third of their blood and returned to the beach.",
     "source": "\"Because their blue, copper-based blood quickly clots in the presence of bacterial toxins, medical researchers use it to test intravenous drugs, vaccines, and medical devices, ensuring that they are free of bacterial contamination.\" \"...'bled' of about one-third of their blood, then returned to the beach relatively unharmed.\" NOAA National Ocean Service, oceanservice.noaa.gov/facts/horseshoe-crab.html"
+  },
+  {
+    "id": "ph-neutron-decay",
+    "topic": "physics",
+    "visual": "atom",
+    "type": "concept",
+    "hook": "A neutron on its own falls apart in about 15 minutes.",
+    "body": "Free of a nucleus, a neutron lasts only about 880 seconds on average before turning into a proton, an electron and an antineutrino. It can do this because it is slightly heavier than those three combined, so the weak force has energy to spare.",
+    "source": "Wietfeldt, arXiv:1411.3687 (CKM 2014): \"A free neutron decays into a proton, electron, and antineutrino with a lifetime of about 880 s. This semileptonic weak decay occurs because the neutron mass is slightly larger than that of the final state system.\" PDG 2014: 880.3 ± 1.1 s."
   }
 ]
