@@ -2218,5 +2218,39 @@
     "hook": "A neutron on its own falls apart in about 15 minutes.",
     "body": "Free of a nucleus, a neutron lasts only about 880 seconds on average before turning into a proton, an electron and an antineutrino. It can do this because it is slightly heavier than those three combined, so the weak force has energy to spare.",
     "source": "Wietfeldt, arXiv:1411.3687 (CKM 2014): \"A free neutron decays into a proton, electron, and antineutrino with a lifetime of about 880 s. This semileptonic weak decay occurs because the neutron mass is slightly larger than that of the final state system.\" PDG 2014: 880.3 ± 1.1 s."
+  },
+  {
+    "id": "ea-quake-day",
+    "topic": "earth",
+    "visual": "core",
+    "type": "concept",
+    "hook": "One earthquake made every day on Earth shorter.",
+    "body": "The 2004 Sumatra quake shortened the day by 2.68 microseconds. It slightly reduced Earth's flattening, pulling mass toward the spin axis. Like a skater drawing in their arms, a planet with its mass closer to the axis spins faster. The North Pole also shifted about 2.5 centimeters.",
+    "source": "NASA Science, FY 2005 Year in Review: \"The earthquake also increased the Earth's rotation and decreased the length of day by 2.68 microseconds.\" Also reports the planet's flattening decreased slightly and the North Pole shifted by about 2.5 centimeters. https://science.nasa.gov/about-us/organization-and-leadership/accomplishments/2005-year-in-review/"
+  },
+  {
+    "id": "ea-brine-lake",
+    "topic": "earth",
+    "visual": "droplet",
+    "type": "concept",
+    "hook": "There are lakes on the ocean floor, with shorelines.",
+    "body": "Brine pools are pockets of water so salty that they are denser than the seawater above. The heavy brine runs downhill along the seafloor and settles in low spots, where it stays separate from the ocean over it. Mussels often ring the edge.",
+    "source": "NOAA Ocean Exploration: \"Essentially an underwater lake, this brine pool was discovered during the Gulf of Mexico 2017 expedition.\" \"Brine is denser than surrounding seawater because it contains more salt.\" \"Thus, it flows along the seafloor, often collecting in massive pools.\" https://oceanexplorer.noaa.gov/multimedia/daily-image-media-20200720/"
+  },
+  {
+    "id": "ea-ocean-heat",
+    "topic": "earth",
+    "visual": "thermometer",
+    "type": "predict",
+    "prompt": "Greenhouse gases trap extra heat in the climate system. Where has most of that heat gone?",
+    "options": [
+      "The air, which is why weather feels warmer",
+      "The ocean",
+      "Land and ice, which soak it up and melt"
+    ],
+    "correctIndex": 1,
+    "reveal": {},
+    "kicker": "The ocean. It has absorbed about 90% of the excess heat from planetary warming over the past century, because water has a high heat capacity and can store a lot of heat. The air we feel is a small share.",
+    "source": "NASA Science, Ocean Warming: \"About 90% of the excess heat from planetary warming over the past century has been absorbed by the ocean.\" \"Water has a high heat capacity, which means it can store a lot of heat.\" https://science.nasa.gov/earth/explore/earth-indicators/ocean-warming/"
   }
 ]
