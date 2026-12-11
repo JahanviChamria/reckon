@@ -2252,5 +2252,55 @@
     "reveal": {},
     "kicker": "The ocean. It has absorbed about 90% of the excess heat from planetary warming over the past century, because water has a high heat capacity and can store a lot of heat. The air we feel is a small share.",
     "source": "NASA Science, Ocean Warming: \"About 90% of the excess heat from planetary warming over the past century has been absorbed by the ocean.\" \"Water has a high heat capacity, which means it can store a lot of heat.\" https://science.nasa.gov/earth/explore/earth-indicators/ocean-warming/"
+  },
+  {
+    "id": "ph-helium-never-freezes",
+    "topic": "physics",
+    "visual": "snowflake",
+    "type": "predict",
+    "prompt": "Cool helium at normal air pressure all the way toward absolute zero. What state does it end in?",
+    "options": [
+      "Solid, freezing a few degrees above absolute zero",
+      "Solid, freezing right at absolute zero",
+      "Liquid, at every temperature"
+    ],
+    "correctIndex": 2,
+    "reveal": {},
+    "kicker": "Liquid, all the way down. Helium atoms are so light and so weakly attracted that their zero-point jiggle shakes any crystal apart. It takes about 25 times air pressure to force it solid.",
+    "source": "Cazorla & Boronat, arXiv:0711.2968: \"helium is the only system that remains liquid under its own vapor pressure (P = 0) at zero temperature.\" \"With an external pressure of ~ 25 bar, the fluid at T = 0 crystallizes.\""
+  },
+  {
+    "id": "ph-negative-temperature",
+    "topic": "physics",
+    "visual": "thermometer",
+    "type": "predict",
+    "prompt": "Physicists have made a gas at a negative absolute temperature. Touching a gas at any positive temperature, it is:",
+    "options": [
+      "Colder than absolute zero",
+      "Neither, the minus sign is just a label",
+      "Hotter than any positive temperature"
+    ],
+    "correctIndex": 2,
+    "reveal": {},
+    "kicker": "Hotter than any positive temperature. Atoms in a system with a capped energy ceiling can pile into the top states, and heat flows out of that arrangement into everything else.",
+    "source": "Braun et al., Science 2013, arXiv:1211.0545: \"negative temperature states are hotter than positive temperature states, i.e. in thermal contact heat would flow from a negative to a positive temperature system.\""
+  },
+  {
+    "id": "ph-lead-battery-relativity",
+    "topic": "physics",
+    "visual": "bolt",
+    "type": "concept",
+    "hook": "Most of your car battery's voltage comes from Einstein.",
+    "body": "Lead is so heavy that its outer electrons race near the nucleus at a large fraction of light speed, which shifts their energies. Calculations show 1.7 to 1.8 volts of a lead-acid cell's 2.1 volts is this relativistic effect. Tin, lead's lighter cousin, gets far less of it, and no tin battery exists.",
+    "source": "Ahuja et al., Phys. Rev. Lett. 106, 018301 (2011), arXiv:1008.4872: \"1.7-1.8 V of this standard voltage arise from relativistic effects, mainly from PbO2 but also from PbSO4.\""
+  },
+  {
+    "id": "ph-proton-decay",
+    "topic": "physics",
+    "visual": "atom",
+    "type": "concept",
+    "hook": "Nobody has ever seen a proton die.",
+    "body": "A lone neutron lasts minutes, yet no proton has ever been caught decaying. Super-Kamiokande watched 50,000 tons of water for over two decades and found none, so one decay mode must take longer than 2.4 × 10^34 years, a trillion trillion times the age of the universe.",
+    "source": "Super-Kamiokande Collaboration, arXiv:2010.16098: \"No candidates have been found for p → e+ π 0 ... τ/B(p → e+ π 0) > 2.4 × 10^34 years at 90% confidence level.\" Age of universe 13.8 billion years."
   }
 ]
