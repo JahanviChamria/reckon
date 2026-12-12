@@ -2302,5 +2302,54 @@
     "hook": "Nobody has ever seen a proton die.",
     "body": "A lone neutron lasts minutes, yet no proton has ever been caught decaying. Super-Kamiokande watched 50,000 tons of water for over two decades and found none, so one decay mode must take longer than 2.4 × 10^34 years, a trillion trillion times the age of the universe.",
     "source": "Super-Kamiokande Collaboration, arXiv:2010.16098: \"No candidates have been found for p → e+ π 0 ... τ/B(p → e+ π 0) > 2.4 × 10^34 years at 90% confidence level.\" Age of universe 13.8 billion years."
+  },
+  {
+    "id": "ea-fundy-resonance",
+    "topic": "earth",
+    "visual": "waves",
+    "type": "predict",
+    "prompt": "Most coasts see tides of 1 to 2 meters. The Bay of Fundy gets up to 12. Why?",
+    "options": [
+      "The Moon pulls harder on it",
+      "Storm surges stack on every tide",
+      "The bay sloshes in time with the tide"
+    ],
+    "correctIndex": 2,
+    "reveal": {
+      "animation": "countUp",
+      "value": 12,
+      "unit": "m tidal range, at most"
+    },
+    "kicker": "The bay is just the right width and depth for water to slosh back and forth every 12 to 13 hours, the same beat as the tide. Each push arrives in step with the last, so the swing keeps growing.",
+    "source": "\"The geometry of the bay causes tidal resonance, which plays a key role in elevating tides.\" \"a tidal range up to 12 meters (38 feet)\". NASA Earth Observatory, science.nasa.gov/earth/earth-observatory/massive-muddy-tides-in-the-bay-of-fundy-145784/"
+  },
+  {
+    "id": "ea-seamount-count",
+    "topic": "earth",
+    "visual": "mountain",
+    "type": "predict",
+    "prompt": "How many underwater mountains rise at least 1,000 meters off the seafloor?",
+    "options": [
+      "About 1,000",
+      "About 10,000",
+      "More than 100,000"
+    ],
+    "correctIndex": 2,
+    "reveal": {
+      "animation": "countUp",
+      "value": 100000,
+      "unit": "seamounts, at least"
+    },
+    "kicker": "More than 100,000, and fewer than 0.1% have been studied. Each one deflects currents and gives animals a surface to settle on, so they work as oases of life in the open sea.",
+    "source": "\"the number of seamounts that are at least 1,000 meters high is thought to be greater than 100,000\"; \"less than one-tenth of a percent of the seamounts in the world have been explored.\" NOAA Ocean Exploration, oceanexplorer.noaa.gov/facts/seamounts.html"
+  },
+  {
+    "id": "ea-internal-waves",
+    "topic": "earth",
+    "visual": "waves",
+    "type": "concept",
+    "hook": "The tallest waves on Earth are hidden under a calm sea.",
+    "body": "The ocean is layered by density and salinity, so each layer can act like a separate fluid. Tides shoving water over seafloor ridges ripple the boundaries between layers, making internal waves hundreds of meters tall. At the surface a boat passenger would barely notice.",
+    "source": "\"Internal waves form because the ocean is layered.\" \"can be hundreds of meters tall and tens to hundreds of kilometers long.\" \"not expressed at the surface in different wave heights.\" NASA Earth Observatory, science.nasa.gov/earth/earth-observatory/waves-above-and-below-the-water-87519/"
   }
 ]
