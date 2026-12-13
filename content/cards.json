@@ -2351,5 +2351,72 @@
     "hook": "The tallest waves on Earth are hidden under a calm sea.",
     "body": "The ocean is layered by density and salinity, so each layer can act like a separate fluid. Tides shoving water over seafloor ridges ripple the boundaries between layers, making internal waves hundreds of meters tall. At the surface a boat passenger would barely notice.",
     "source": "\"Internal waves form because the ocean is layered.\" \"can be hundreds of meters tall and tens to hundreds of kilometers long.\" \"not expressed at the surface in different wave heights.\" NASA Earth Observatory, science.nasa.gov/earth/earth-observatory/waves-above-and-below-the-water-87519/"
+  },
+  {
+    "id": "sp-observable-radius",
+    "topic": "space",
+    "visual": "spiral",
+    "type": "predict",
+    "prompt": "The universe is 13.8 billion years old, so the oldest light we can see has traveled for 13.8 billion years. How far away is the matter that sent it, today?",
+    "options": [
+      "13.8 billion light-years",
+      "27.6 billion light-years, twice as far",
+      "About 46 billion light-years"
+    ],
+    "correctIndex": 2,
+    "reveal": {
+      "animation": "countUp",
+      "value": 46,
+      "unit": "billion light-years"
+    },
+    "kicker": "About 46 billion light-years. Space kept stretching while the light was in flight, so the matter that sent it was carried far beyond the distance the light itself covered.",
+    "source": "\"Currently observable light that has been travelling towards us since the beginning of the universe, was emitted from comoving positions that are now 46 Glyr from us.\" Davis & Lineweaver 2004, PASA 21, 97, arXiv:astro-ph/0310808. Age: Planck 2018, \"an age of 13.8 billion years,\" arXiv:1807.06209."
+  },
+  {
+    "id": "sp-faster-than-light-galaxies",
+    "topic": "space",
+    "visual": "spiral",
+    "type": "concept",
+    "hook": "Telescopes routinely see galaxies that are receding faster than light.",
+    "body": "The stretching of space adds up with distance, so far enough away the recession speed passes the speed of light. Those galaxies are at rest in their own neighborhoods, so nothing breaks special relativity, and their light still finds its way to us.",
+    "source": "\"We show that we can observe galaxies that have, and always have had, recession velocities greater than the speed of light.\" \"All galaxies at redshifts greater than z ~ 1.46 today are receding superluminally.\" Davis & Lineweaver 2004, PASA 21, 97, arXiv:astro-ph/0310808."
+  },
+  {
+    "id": "sp-neutrino-flood",
+    "topic": "space",
+    "visual": "sun",
+    "type": "concept",
+    "hook": "About 60 billion neutrinos from the Sun's core cross every fingernail-sized patch of you, each second.",
+    "body": "Fusion in the core releases neutrinos, and they barely interact with ordinary matter, so they stream out of the Sun and straight through us. Borexino, a 100-ton detector deep underground, catches only about 134 of the Sun's main-reaction (pp) neutrinos a day.",
+    "source": "Borexino measured a pp neutrino rate of 134 +/- 10 counts per day per 100 ton and a flux of (6.1 +/- 0.5) x 10^10 cm^-2 s^-1. Borexino Collaboration, \"Simultaneous precision spectroscopy of pp, 7Be, and pep solar neutrinos with Borexino Phase-II,\" Phys. Rev. D 100, 082004, arXiv:1707.09279."
+  },
+  {
+    "id": "sp-white-dwarf-freeze",
+    "topic": "space",
+    "visual": "star",
+    "type": "concept",
+    "hook": "Dead stars freeze solid, and the freezing keeps them warm for about a billion years.",
+    "body": "A white dwarf has no fusion left, so it only cools. Once cool enough, the carbon and oxygen ions in its core lock into a crystal, releasing latent heat the way freezing water does. Gaia data show white dwarfs piling up at this stage, stalled by that heat.",
+    "source": "\"...crystallization of the non-degenerate carbon and oxygen ions in the core, which releases a considerable amount of latent heat and delays the cooling process by about one billion years.\" \"...a pile-up in the cooling sequence of evolving white dwarfs within 100 parsecs of the Sun...\" Tremblay et al. 2019, Nature 565, 202, arXiv:1908.00370."
+  },
+  {
+    "id": "sp-pulsar-spin",
+    "topic": "space",
+    "visual": "star",
+    "type": "predict",
+    "prompt": "In 2006 astronomers found a neutron star that broke the spin record. How many times a second does it turn?",
+    "options": [
+      "About once a second, like a lighthouse",
+      "About 70 times a second, like a hummingbird's wings",
+      "716 times a second"
+    ],
+    "correctIndex": 2,
+    "reveal": {
+      "animation": "countUp",
+      "value": 716,
+      "unit": "turns every second"
+    },
+    "kicker": "716 times a second. It only holds together because it is tiny: at that spin its radius must be under 16 km, so its surface races at up to roughly a quarter of the speed of light.",
+    "source": "\"We have discovered a 716-Hz eclipsing binary radio pulsar in the globular cluster Terzan 5... It is the fastest-spinning neutron star ever found.\" \"If the pulsar has a mass less than 2 Msun, then its radius is constrained by the spin rate to be < 16 km.\" Hessels et al. 2006, Science 311, 1901, arXiv:astro-ph/0601337. Quarter of light speed: 2 pi x 16 km x 716 /s = 7.2e4 km/s = 0.24 c."
   }
 ]
