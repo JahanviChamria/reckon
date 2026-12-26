@@ -2209,5 +2209,214 @@
     "reveal": {},
     "kicker": "It clots when it meets bacterial toxins. A clot in the test tube means contamination, so the crab's blood works as a germ detector. Crabs are bled of about a third of their blood and returned to the beach.",
     "source": "\"Because their blue, copper-based blood quickly clots in the presence of bacterial toxins, medical researchers use it to test intravenous drugs, vaccines, and medical devices, ensuring that they are free of bacterial contamination.\" \"...'bled' of about one-third of their blood, then returned to the beach relatively unharmed.\" NOAA National Ocean Service, oceanservice.noaa.gov/facts/horseshoe-crab.html"
+  },
+  {
+    "id": "ph-neutron-decay",
+    "topic": "physics",
+    "visual": "atom",
+    "type": "concept",
+    "hook": "A neutron on its own falls apart in about 15 minutes.",
+    "body": "Free of a nucleus, a neutron lasts only about 880 seconds on average before turning into a proton, an electron and an antineutrino. It can do this because it is slightly heavier than those three combined, so the weak force has energy to spare.",
+    "source": "Wietfeldt, arXiv:1411.3687 (CKM 2014): \"A free neutron decays into a proton, electron, and antineutrino with a lifetime of about 880 s. This semileptonic weak decay occurs because the neutron mass is slightly larger than that of the final state system.\" PDG 2014: 880.3 ± 1.1 s."
+  },
+  {
+    "id": "ea-quake-day",
+    "topic": "earth",
+    "visual": "core",
+    "type": "concept",
+    "hook": "One earthquake made every day on Earth shorter.",
+    "body": "The 2004 Sumatra quake shortened the day by 2.68 microseconds. It slightly reduced Earth's flattening, pulling mass toward the spin axis. Like a skater drawing in their arms, a planet with its mass closer to the axis spins faster. The North Pole also shifted about 2.5 centimeters.",
+    "source": "NASA Science, FY 2005 Year in Review: \"The earthquake also increased the Earth's rotation and decreased the length of day by 2.68 microseconds.\" Also reports the planet's flattening decreased slightly and the North Pole shifted by about 2.5 centimeters. https://science.nasa.gov/about-us/organization-and-leadership/accomplishments/2005-year-in-review/"
+  },
+  {
+    "id": "ea-brine-lake",
+    "topic": "earth",
+    "visual": "droplet",
+    "type": "concept",
+    "hook": "There are lakes on the ocean floor, with shorelines.",
+    "body": "Brine pools are pockets of water so salty that they are denser than the seawater above. The heavy brine runs downhill along the seafloor and settles in low spots, where it stays separate from the ocean over it. Mussels often ring the edge.",
+    "source": "NOAA Ocean Exploration: \"Essentially an underwater lake, this brine pool was discovered during the Gulf of Mexico 2017 expedition.\" \"Brine is denser than surrounding seawater because it contains more salt.\" \"Thus, it flows along the seafloor, often collecting in massive pools.\" https://oceanexplorer.noaa.gov/multimedia/daily-image-media-20200720/"
+  },
+  {
+    "id": "ea-ocean-heat",
+    "topic": "earth",
+    "visual": "thermometer",
+    "type": "predict",
+    "prompt": "Greenhouse gases trap extra heat in the climate system. Where has most of that heat gone?",
+    "options": [
+      "The air, which is why weather feels warmer",
+      "The ocean",
+      "Land and ice, which soak it up and melt"
+    ],
+    "correctIndex": 1,
+    "reveal": {},
+    "kicker": "The ocean. It has absorbed about 90% of the excess heat from planetary warming over the past century, because water has a high heat capacity and can store a lot of heat. The air we feel is a small share.",
+    "source": "NASA Science, Ocean Warming: \"About 90% of the excess heat from planetary warming over the past century has been absorbed by the ocean.\" \"Water has a high heat capacity, which means it can store a lot of heat.\" https://science.nasa.gov/earth/explore/earth-indicators/ocean-warming/"
+  },
+  {
+    "id": "ph-helium-never-freezes",
+    "topic": "physics",
+    "visual": "snowflake",
+    "type": "predict",
+    "prompt": "Cool helium at normal air pressure all the way toward absolute zero. What state does it end in?",
+    "options": [
+      "Solid, freezing a few degrees above absolute zero",
+      "Solid, freezing right at absolute zero",
+      "Liquid, at every temperature"
+    ],
+    "correctIndex": 2,
+    "reveal": {},
+    "kicker": "Liquid, all the way down. Helium atoms are so light and so weakly attracted that their zero-point jiggle shakes any crystal apart. It takes about 25 times air pressure to force it solid.",
+    "source": "Cazorla & Boronat, arXiv:0711.2968: \"helium is the only system that remains liquid under its own vapor pressure (P = 0) at zero temperature.\" \"With an external pressure of ~ 25 bar, the fluid at T = 0 crystallizes.\""
+  },
+  {
+    "id": "ph-negative-temperature",
+    "topic": "physics",
+    "visual": "thermometer",
+    "type": "predict",
+    "prompt": "Physicists have made a gas at a negative absolute temperature. Touching a gas at any positive temperature, it is:",
+    "options": [
+      "Colder than absolute zero",
+      "Neither, the minus sign is just a label",
+      "Hotter than any positive temperature"
+    ],
+    "correctIndex": 2,
+    "reveal": {},
+    "kicker": "Hotter than any positive temperature. Atoms in a system with a capped energy ceiling can pile into the top states, and heat flows out of that arrangement into everything else.",
+    "source": "Braun et al., Science 2013, arXiv:1211.0545: \"negative temperature states are hotter than positive temperature states, i.e. in thermal contact heat would flow from a negative to a positive temperature system.\""
+  },
+  {
+    "id": "ph-lead-battery-relativity",
+    "topic": "physics",
+    "visual": "bolt",
+    "type": "concept",
+    "hook": "Most of your car battery's voltage comes from Einstein.",
+    "body": "Lead is so heavy that its outer electrons race near the nucleus at a large fraction of light speed, which shifts their energies. Calculations show 1.7 to 1.8 volts of a lead-acid cell's 2.1 volts is this relativistic effect. Tin, lead's lighter cousin, gets far less of it, and no tin battery exists.",
+    "source": "Ahuja et al., Phys. Rev. Lett. 106, 018301 (2011), arXiv:1008.4872: \"1.7-1.8 V of this standard voltage arise from relativistic effects, mainly from PbO2 but also from PbSO4.\""
+  },
+  {
+    "id": "ph-proton-decay",
+    "topic": "physics",
+    "visual": "atom",
+    "type": "concept",
+    "hook": "Nobody has ever seen a proton die.",
+    "body": "A lone neutron lasts minutes, yet no proton has ever been caught decaying. Super-Kamiokande watched 50,000 tons of water for over two decades and found none, so one decay mode must take longer than 2.4 × 10^34 years, a trillion trillion times the age of the universe.",
+    "source": "Super-Kamiokande Collaboration, arXiv:2010.16098: \"No candidates have been found for p → e+ π 0 ... τ/B(p → e+ π 0) > 2.4 × 10^34 years at 90% confidence level.\" Age of universe 13.8 billion years."
+  },
+  {
+    "id": "ea-fundy-resonance",
+    "topic": "earth",
+    "visual": "waves",
+    "type": "predict",
+    "prompt": "Most coasts see tides of 1 to 2 meters. The Bay of Fundy gets up to 12. Why?",
+    "options": [
+      "The Moon pulls harder on it",
+      "Storm surges stack on every tide",
+      "The bay sloshes in time with the tide"
+    ],
+    "correctIndex": 2,
+    "reveal": {
+      "animation": "countUp",
+      "value": 12,
+      "unit": "m tidal range, at most"
+    },
+    "kicker": "The bay is just the right width and depth for water to slosh back and forth every 12 to 13 hours, the same beat as the tide. Each push arrives in step with the last, so the swing keeps growing.",
+    "source": "\"The geometry of the bay causes tidal resonance, which plays a key role in elevating tides.\" \"a tidal range up to 12 meters (38 feet)\". NASA Earth Observatory, science.nasa.gov/earth/earth-observatory/massive-muddy-tides-in-the-bay-of-fundy-145784/"
+  },
+  {
+    "id": "ea-seamount-count",
+    "topic": "earth",
+    "visual": "mountain",
+    "type": "predict",
+    "prompt": "How many underwater mountains rise at least 1,000 meters off the seafloor?",
+    "options": [
+      "About 1,000",
+      "About 10,000",
+      "More than 100,000"
+    ],
+    "correctIndex": 2,
+    "reveal": {
+      "animation": "countUp",
+      "value": 100000,
+      "unit": "seamounts, at least"
+    },
+    "kicker": "More than 100,000, and fewer than 0.1% have been studied. Each one deflects currents and gives animals a surface to settle on, so they work as oases of life in the open sea.",
+    "source": "\"the number of seamounts that are at least 1,000 meters high is thought to be greater than 100,000\"; \"less than one-tenth of a percent of the seamounts in the world have been explored.\" NOAA Ocean Exploration, oceanexplorer.noaa.gov/facts/seamounts.html"
+  },
+  {
+    "id": "ea-internal-waves",
+    "topic": "earth",
+    "visual": "waves",
+    "type": "concept",
+    "hook": "The tallest waves on Earth are hidden under a calm sea.",
+    "body": "The ocean is layered by density and salinity, so each layer can act like a separate fluid. Tides shoving water over seafloor ridges ripple the boundaries between layers, making internal waves hundreds of meters tall. At the surface a boat passenger would barely notice.",
+    "source": "\"Internal waves form because the ocean is layered.\" \"can be hundreds of meters tall and tens to hundreds of kilometers long.\" \"not expressed at the surface in different wave heights.\" NASA Earth Observatory, science.nasa.gov/earth/earth-observatory/waves-above-and-below-the-water-87519/"
+  },
+  {
+    "id": "sp-observable-radius",
+    "topic": "space",
+    "visual": "spiral",
+    "type": "predict",
+    "prompt": "The universe is 13.8 billion years old, so the oldest light we can see has traveled for 13.8 billion years. How far away is the matter that sent it, today?",
+    "options": [
+      "13.8 billion light-years",
+      "27.6 billion light-years, twice as far",
+      "About 46 billion light-years"
+    ],
+    "correctIndex": 2,
+    "reveal": {
+      "animation": "countUp",
+      "value": 46,
+      "unit": "billion light-years"
+    },
+    "kicker": "About 46 billion light-years. Space kept stretching while the light was in flight, so the matter that sent it was carried far beyond the distance the light itself covered.",
+    "source": "\"Currently observable light that has been travelling towards us since the beginning of the universe, was emitted from comoving positions that are now 46 Glyr from us.\" Davis & Lineweaver 2004, PASA 21, 97, arXiv:astro-ph/0310808. Age: Planck 2018, \"an age of 13.8 billion years,\" arXiv:1807.06209."
+  },
+  {
+    "id": "sp-faster-than-light-galaxies",
+    "topic": "space",
+    "visual": "spiral",
+    "type": "concept",
+    "hook": "Telescopes routinely see galaxies that are receding faster than light.",
+    "body": "The stretching of space adds up with distance, so far enough away the recession speed passes the speed of light. Those galaxies are at rest in their own neighborhoods, so nothing breaks special relativity, and their light still finds its way to us.",
+    "source": "\"We show that we can observe galaxies that have, and always have had, recession velocities greater than the speed of light.\" \"All galaxies at redshifts greater than z ~ 1.46 today are receding superluminally.\" Davis & Lineweaver 2004, PASA 21, 97, arXiv:astro-ph/0310808."
+  },
+  {
+    "id": "sp-neutrino-flood",
+    "topic": "space",
+    "visual": "sun",
+    "type": "concept",
+    "hook": "About 60 billion neutrinos from the Sun's core cross every fingernail-sized patch of you, each second.",
+    "body": "Fusion in the core releases neutrinos, and they barely interact with ordinary matter, so they stream out of the Sun and straight through us. Borexino, a 100-ton detector deep underground, catches only about 134 of the Sun's main-reaction (pp) neutrinos a day.",
+    "source": "Borexino measured a pp neutrino rate of 134 +/- 10 counts per day per 100 ton and a flux of (6.1 +/- 0.5) x 10^10 cm^-2 s^-1. Borexino Collaboration, \"Simultaneous precision spectroscopy of pp, 7Be, and pep solar neutrinos with Borexino Phase-II,\" Phys. Rev. D 100, 082004, arXiv:1707.09279."
+  },
+  {
+    "id": "sp-white-dwarf-freeze",
+    "topic": "space",
+    "visual": "star",
+    "type": "concept",
+    "hook": "Dead stars freeze solid, and the freezing keeps them warm for about a billion years.",
+    "body": "A white dwarf has no fusion left, so it only cools. Once cool enough, the carbon and oxygen ions in its core lock into a crystal, releasing latent heat the way freezing water does. Gaia data show white dwarfs piling up at this stage, stalled by that heat.",
+    "source": "\"...crystallization of the non-degenerate carbon and oxygen ions in the core, which releases a considerable amount of latent heat and delays the cooling process by about one billion years.\" \"...a pile-up in the cooling sequence of evolving white dwarfs within 100 parsecs of the Sun...\" Tremblay et al. 2019, Nature 565, 202, arXiv:1908.00370."
+  },
+  {
+    "id": "sp-pulsar-spin",
+    "topic": "space",
+    "visual": "star",
+    "type": "predict",
+    "prompt": "In 2006 astronomers found a neutron star that broke the spin record. How many times a second does it turn?",
+    "options": [
+      "About once a second, like a lighthouse",
+      "About 70 times a second, like a hummingbird's wings",
+      "716 times a second"
+    ],
+    "correctIndex": 2,
+    "reveal": {
+      "animation": "countUp",
+      "value": 716,
+      "unit": "turns every second"
+    },
+    "kicker": "716 times a second. It only holds together because it is tiny: at that spin its radius must be under 16 km, so its surface races at up to roughly a quarter of the speed of light.",
+    "source": "\"We have discovered a 716-Hz eclipsing binary radio pulsar in the globular cluster Terzan 5... It is the fastest-spinning neutron star ever found.\" \"If the pulsar has a mass less than 2 Msun, then its radius is constrained by the spin rate to be < 16 km.\" Hessels et al. 2006, Science 311, 1901, arXiv:astro-ph/0601337. Quarter of light speed: 2 pi x 16 km x 716 /s = 7.2e4 km/s = 0.24 c."
   }
 ]
