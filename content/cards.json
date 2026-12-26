@@ -1972,5 +1972,451 @@
     "hook": "Satellites have photographed the ocean glowing at night.",
     "body": "In a milky sea, luminous bacteria surge alongside certain algae and stay lit for days to weeks. One event in 2019 covered about 100,000 square kilometers, roughly the area of Iceland, and lasted from late July into early September. Sailors have described these glowing seas since the 1600s.",
     "source": "\"At its largest extent, the milky sea event spanned 100,000 square kilometers\"; \"the bacteria in milky seas can stay lit for days to weeks\"; \"Sailors have sporadically encountered this phenomenon since at least the 1600s.\" NASA Earth Observatory, science.nasa.gov/earth/earth-observatory/hunting-milky-seas-by-satellite-149017/"
+  },
+  {
+    "id": "ea-coldest-place",
+    "topic": "earth",
+    "visual": "thermometer",
+    "type": "predict",
+    "prompt": "Where is the coldest place anywhere in the Earth system?",
+    "options": [
+      "The Antarctic ice plateau",
+      "The top of the troposphere, where jets cruise",
+      "The top of the mesosphere, about 80 km up"
+    ],
+    "correctIndex": 2,
+    "reveal": {
+      "animation": "countUp",
+      "value": 85,
+      "unit": "°C below zero, on average"
+    },
+    "kicker": "The stratosphere warms with height because ozone absorbs ultraviolet light. Above it, the mesosphere cools with every kilometer, and its top averages about minus 85°C. The little water vapor there freezes into noctilucent clouds, the highest clouds on Earth.",
+    "source": "\"Because of that UV radiation, the higher up you go into the stratosphere, the warmer temperatures become.\" \"The top of this layer is the coldest place found within the Earth system,\" \"with an average temperature of about minus 85 degrees Celsius.\" NASA Science, science.nasa.gov/earth/earth-atmosphere/earths-atmosphere-a-multi-layered-cake/"
+  },
+  {
+    "id": "ea-rogue-wave",
+    "topic": "earth",
+    "visual": "waves",
+    "type": "predict",
+    "prompt": "Sailors' tales of freak waves were treated as folklore for centuries. What makes a wave officially rogue?",
+    "options": [
+      "It stands taller than 30 meters",
+      "It is more than twice the size of the waves around it",
+      "It arrives out of a dead calm"
+    ],
+    "correctIndex": 1,
+    "reveal": {
+      "animation": "countUp",
+      "value": 2,
+      "unit": "× its neighbors"
+    },
+    "kicker": "Size is relative. Swells travel at different speeds and directions, so now and then their crests line up and stack. Waves running against a current, such as the Gulf Stream, can also bunch together. NOAA notes one 18-meter wave off South Carolina in only 15-knot winds.",
+    "source": "\"Rogues, called 'extreme storm waves' by scientists, are those waves which are greater than twice the size of surrounding waves.\" \"Extreme waves often form because swells, while traveling across the ocean, do so at different speeds and directions.\" NOAA National Ocean Service, oceanservice.noaa.gov/facts/roguewaves.html"
+  },
+  {
+    "id": "ea-kelvin-wave",
+    "topic": "earth",
+    "visual": "waves",
+    "type": "concept",
+    "hook": "A wave thousands of miles long raises the Pacific by only a foot.",
+    "body": "A Kelvin wave is a slow bulge of warm water, raising sea level by about 6 to 12 inches, and it crawls east at 5 to 10 miles per hour. The trip across the Pacific takes two to three months. Underneath, it pushes the cooler thermocline down, so the surface warms, and El Niño years bring several of them.",
+    "source": "\"Kelvin waves are slow-moving, relatively flat, warm water waves that stretch thousands of miles across the Pacific Ocean.\" \"Kelvin waves move slowly, at about five to ten miles per hour.\" \"These waves also temporarily raise sea level, by about 6 to 12 inches or more.\" NOAA National Ocean Service, oceanservice.noaa.gov/facts/kelvin-waves.html"
+  },
+  {
+    "id": "ea-underwater-waterfall",
+    "topic": "earth",
+    "visual": "droplet",
+    "type": "predict",
+    "prompt": "Where is the largest waterfall on Earth?",
+    "options": [
+      "Niagara Falls",
+      "Angel Falls, Venezuela",
+      "Under the sea, between Iceland and Greenland"
+    ],
+    "correctIndex": 2,
+    "reveal": {
+      "animation": "countUp",
+      "value": 10000,
+      "unit": "feet of plunge, underwater"
+    },
+    "kicker": "In the Denmark Strait, cold salty water from the Nordic Seas meets warmer water from the Irminger Sea. The cold water is denser, so it sinks and pours down the seafloor drop in an undersea cataract, moving over 123 million cubic feet of water per second.",
+    "source": "\"The world's largest waterfall is in the ocean beneath the Denmark Strait.\" \"The cold, dense water quickly sinks below the warmer water.\" The cataracts \"plunge to a depth of 10,000 feet.\" Flow \"estimated at well over 123 million cubic feet per second.\" NOAA National Ocean Service, oceanservice.noaa.gov/facts/largest-waterfall.html"
+  },
+  {
+    "id": "ea-land-rebound",
+    "topic": "earth",
+    "visual": "mountain",
+    "type": "concept",
+    "hook": "The ice age ended, but the land is still springing back.",
+    "body": "Ice-age glaciers were heavy enough to push the crust down, and the ground just beyond their edge bulged up. Now the ice is gone, so the pressed land slowly rises while the bulge slowly collapses. North America is still rising where the ice sat, and the U.S. East Coast and Great Lakes regions are still sinking.",
+    "source": "\"Glacial isostatic adjustment is the ongoing movement of land once burdened by ice-age glaciers.\" \"North America is still rising where the massive layers of ice pushed it down.\" \"Even the strongest materials (including the Earth's crust) move, or deform, when enough pressure is applied.\" NOAA National Ocean Service, oceanservice.noaa.gov/facts/glacial-adjustment.html"
+  },
+  {
+    "id": "sp-iron-end",
+    "topic": "space",
+    "visual": "core",
+    "type": "concept",
+    "hook": "A giant star's last fuel is iron, and burning it costs energy instead of making it.",
+    "body": "A massive star fuses heavier and heavier elements, each stage buying less time. Silicon to iron lasts days. Fusing iron takes energy in rather than giving it out, so nothing holds the core up. It collapses, rebounds, and the shock wave becomes a supernova.",
+    "source": "\"For the largest stars, this chain continues until silicon fuses into iron.\" \"By the time silicon fuses into iron, the star runs out of fuel in a matter of days.\" \"The next step would be fusing iron into some heavier element but doing so requires energy instead of releasing it.\" \"The result is a huge explosion called a supernova.\" NASA Science, Stars, science.nasa.gov/universe/stars/"
+  },
+  {
+    "id": "sp-sun-fate",
+    "topic": "space",
+    "visual": "sun",
+    "type": "predict",
+    "prompt": "At the end of its life, what will the Sun become?",
+    "options": [
+      "A supernova",
+      "A black hole",
+      "A white dwarf"
+    ],
+    "correctIndex": 2,
+    "reveal": {
+      "animation": "countUp",
+      "value": 1,
+      "unit": "Earth across"
+    },
+    "kicker": "The Sun is too light for either. It will swell into a red giant, then its outer layers blow away as a planetary nebula. What remains is a white dwarf, about Earth-size but hundreds of thousands of times more massive. NASA ties neutron stars to stars 8 to 20 times the Sun's mass, and black holes to heavier ones.",
+    "source": "\"In about 10 billion years, after its time as a red giant, the Sun will become a white dwarf.\" \"Eventually, all of its outer layers blow away, creating an expanding cloud of dust and gas called a planetary nebula.\" White dwarf is \"usually Earth-size but hundreds of thousands of times more massive.\" Neutron stars form from \"a main sequence star with between about eight and 20 times the Sun's mass.\" \"Heavier stars produce stellar-mass black holes.\" NASA Science, Types of Stars, science.nasa.gov/universe/stars/types/"
+  },
+  {
+    "id": "sp-galactic-year",
+    "topic": "space",
+    "visual": "spiral",
+    "type": "predict",
+    "prompt": "The Sun circles the center of the Milky Way. How long does one lap take?",
+    "options": [
+      "About 2 million years",
+      "About 240 million years",
+      "About 4 billion years"
+    ],
+    "correctIndex": 1,
+    "reveal": {
+      "animation": "countUp",
+      "value": 240,
+      "unit": "million years per lap"
+    },
+    "kicker": "The galaxy's disk spans more than 100,000 light-years, so even at high speed one orbit is vast. The Sun is about 4.6 billion years old, which makes fewer than 20 laps so far.",
+    "source": "\"Our solar system takes about 240 million years to orbit the Milky Way just once.\" \"It's a spiral galaxy with a disk of stars spanning more than 100,000 light-years.\" NASA Science, Galaxies, science.nasa.gov/universe/galaxies/. Sun formed about 4.6 billion years ago: NASA Science, Sun Facts, science.nasa.gov/sun/facts/"
+  },
+  {
+    "id": "sp-sun-pole-flip",
+    "topic": "space",
+    "visual": "sun",
+    "type": "concept",
+    "hook": "The Sun's north and south magnetic poles swap places about every 11 years.",
+    "body": "The Sun is not solid, so different parts rotate at different rates, and its magnetic field pokes out through the surface as sunspots. Over each cycle the Sun's atmosphere swings from quiet and calm to violently active, and the poles trade polarity.",
+    "source": "\"Approximately every 11 years, the Sun's geographic poles change their magnetic polarity.\" \"During this cycle, the Sun's photosphere, chromosphere, and corona change from quiet and calm to violently active.\" \"Since the Sun is not solid, different parts rotate at different rates.\" \"Sunspots are created where bits of the Sun's magnetic field poke out from the interior into the Sun's atmosphere.\" NASA Science, Sun Facts, science.nasa.gov/sun/facts/"
+  },
+  {
+    "id": "sp-scale-sun",
+    "topic": "space",
+    "type": "interactive",
+    "question": "The Sun is about 100 times wider than Earth. Zoom out from Earth to see it.",
+    "widget": "scaleZoom",
+    "params": {
+      "minExp": 6.8,
+      "maxExp": 9.4,
+      "startExp": 7.1
+    },
+    "source": "Earth diameter 1.27×10^7 m; Sun diameter about 1.4 million km (1.4×10^9 m), \"about 100 times wider than Earth.\" NASA Science, Sun Facts, science.nasa.gov/sun/facts/"
+  },
+  {
+    "id": "ph-proton-mass",
+    "topic": "physics",
+    "visual": "atom",
+    "type": "concept",
+    "hook": "Most of your mass is not made of anything that has mass.",
+    "body": "A proton is far heavier than the three quarks inside it. Lattice calculations find only about 9% of its mass comes from the quark masses themselves. The rest is energy: quarks racing around (33%), the gluon field binding them (37%) and a quantum quirk of that field (23%). Since mass is energy divided by c squared, that energy weighs.",
+    "source": "Yang et al. (chiQCD), Proton Mass Decomposition from the QCD Energy Momentum Tensor, arXiv:1808.08677 (Phys. Rev. Lett. 121, 212001): quark energy 33%, glue field energy 37%, trace anomaly 23%, quark condensate 9%."
+  },
+  {
+    "id": "ph-erase-cost",
+    "topic": "physics",
+    "visual": "thermometer",
+    "type": "concept",
+    "hook": "Deleting a bit has a minimum price in heat. Saving one does not.",
+    "body": "Erasing a bit throws away one of two possible states, and that lost information must show up as entropy. So at least kT ln 2 of work is dissipated as heat, about 3×10^-21 joules at room temperature. A 2014 experiment with a trapped particle confirmed it, and found manipulations that erase nothing can be done with no such cost.",
+    "source": "Jun, Gavrilov, Bechhoefer, Phys. Rev. Lett. 113, 190601 (2014), arXiv:1408.5089. Landauer 1961. kT ln2 at 300 K = 2.87×10^-21 J."
+  },
+  {
+    "id": "li-greenland-shark-age",
+    "topic": "life",
+    "visual": "snowflake",
+    "type": "concept",
+    "hook": "A Greenland shark's age is read from its eyes.",
+    "body": "The shark has no fin spines and no hard tissue, so there are no growth rings to count. Proteins in the eye form before birth and never break down, so carbon-dating them gives an age. The largest shark measured came out between 272 and 512 years old. One theory credits a slow metabolism in cold, deep water.",
+    "source": "\"Inside the shark's eyes, there are proteins that are formed before birth and do not degrade with age\"; \"The largest shark they found, a 5-meter female, was between 272 and 512 years old according to their estimates.\" NOAA National Ocean Service, oceanservice.noaa.gov/facts/greenland-shark.html"
+  },
+  {
+    "id": "li-whale-fall",
+    "topic": "life",
+    "visual": "cell",
+    "type": "concept",
+    "hook": "A single dead whale can feed a deep-sea ecosystem for decades.",
+    "body": "Scavengers strip the soft tissue in months. Then the bones rot and release sulfides, and microbes live off the chemical reactions, becoming the base of a food web with no sunlight. The skeleton can support rich communities for years to decades.",
+    "source": "\"The whale skeleton can support rich communities for years to decades, both as a hard substrate ... and as a source of sulfides from the decay of organic compounds of whale bones. Microbes live off of the energy released from these chemical reactions and form the basis of ecosystems for as long as the food source lasts.\" NOAA National Ocean Service, oceanservice.noaa.gov/facts/whale-fall.html"
+  },
+  {
+    "id": "li-glass-sponge-reef",
+    "topic": "life",
+    "visual": "waves",
+    "type": "predict",
+    "prompt": "Reefs built by glass sponges were thought to have died out about 40 million years ago. What did Canadian scientists find off British Columbia in 1987?",
+    "options": [
+      "More giant fossil cliffs",
+      "Living reefs about 9,000 years old",
+      "A few lone surviving sponges"
+    ],
+    "correctIndex": 1,
+    "reveal": {
+      "animation": "countUp",
+      "value": 9000,
+      "unit": "years old, and still alive"
+    },
+    "kicker": "Living reefs about 9,000 years old. Glass sponges grow skeletons from silica, and these reefs on British Columbia's northern coast are the only ones of their kind known to exist.",
+    "source": "\"Glass sponge reefs were thought to have gone extinct about 40 million years ago ... In 1987, however, a team of Canadian scientists discovered 9,000-year-old living glass sponge reefs on British Columbia's northern coast. To date, these are the only such reefs known to exist.\" NOAA National Ocean Service, oceanservice.noaa.gov/facts/glass-sponge.html"
+  },
+  {
+    "id": "li-marine-snow",
+    "topic": "life",
+    "visual": "droplet",
+    "type": "predict",
+    "prompt": "Dead plankton, waste and dust sink through the open ocean as flakes of marine snow. How long can one flake take to reach the seafloor?",
+    "options": [
+      "Minutes",
+      "A few hours",
+      "Weeks"
+    ],
+    "correctIndex": 2,
+    "reveal": {},
+    "kicker": "Weeks. Flakes of dead matter grow as they fall, some reaching several centimeters across, and they feed deep-sea animals. What is left becomes ooze on about three quarters of the deep floor.",
+    "source": "\"Some flakes fall for weeks before finally reaching the ocean floor.\" \"The 'snowflakes' grow as they fall, some reaching several centimeters in diameter.\" \"About three-quarters of the deep ocean floor is covered in this thick, smooth ooze. The ooze collects as much as six meters every million years.\" NOAA National Ocean Service, oceanservice.noaa.gov/facts/marinesnow.html"
+  },
+  {
+    "id": "li-horseshoe-blood",
+    "topic": "life",
+    "visual": "heart",
+    "type": "predict",
+    "prompt": "Horseshoe crab blood is blue and copper-based. Labs use it to test vaccines and drugs for contamination. What does it do?",
+    "options": [
+      "Kills bacteria on contact",
+      "Glows when germs are present",
+      "Clots when it meets bacterial toxins"
+    ],
+    "correctIndex": 2,
+    "reveal": {},
+    "kicker": "It clots when it meets bacterial toxins. A clot in the test tube means contamination, so the crab's blood works as a germ detector. Crabs are bled of about a third of their blood and returned to the beach.",
+    "source": "\"Because their blue, copper-based blood quickly clots in the presence of bacterial toxins, medical researchers use it to test intravenous drugs, vaccines, and medical devices, ensuring that they are free of bacterial contamination.\" \"...'bled' of about one-third of their blood, then returned to the beach relatively unharmed.\" NOAA National Ocean Service, oceanservice.noaa.gov/facts/horseshoe-crab.html"
+  },
+  {
+    "id": "ph-neutron-decay",
+    "topic": "physics",
+    "visual": "atom",
+    "type": "concept",
+    "hook": "A neutron on its own falls apart in about 15 minutes.",
+    "body": "Free of a nucleus, a neutron lasts only about 880 seconds on average before turning into a proton, an electron and an antineutrino. It can do this because it is slightly heavier than those three combined, so the weak force has energy to spare.",
+    "source": "Wietfeldt, arXiv:1411.3687 (CKM 2014): \"A free neutron decays into a proton, electron, and antineutrino with a lifetime of about 880 s. This semileptonic weak decay occurs because the neutron mass is slightly larger than that of the final state system.\" PDG 2014: 880.3 ± 1.1 s."
+  },
+  {
+    "id": "ea-quake-day",
+    "topic": "earth",
+    "visual": "core",
+    "type": "concept",
+    "hook": "One earthquake made every day on Earth shorter.",
+    "body": "The 2004 Sumatra quake shortened the day by 2.68 microseconds. It slightly reduced Earth's flattening, pulling mass toward the spin axis. Like a skater drawing in their arms, a planet with its mass closer to the axis spins faster. The North Pole also shifted about 2.5 centimeters.",
+    "source": "NASA Science, FY 2005 Year in Review: \"The earthquake also increased the Earth's rotation and decreased the length of day by 2.68 microseconds.\" Also reports the planet's flattening decreased slightly and the North Pole shifted by about 2.5 centimeters. https://science.nasa.gov/about-us/organization-and-leadership/accomplishments/2005-year-in-review/"
+  },
+  {
+    "id": "ea-brine-lake",
+    "topic": "earth",
+    "visual": "droplet",
+    "type": "concept",
+    "hook": "There are lakes on the ocean floor, with shorelines.",
+    "body": "Brine pools are pockets of water so salty that they are denser than the seawater above. The heavy brine runs downhill along the seafloor and settles in low spots, where it stays separate from the ocean over it. Mussels often ring the edge.",
+    "source": "NOAA Ocean Exploration: \"Essentially an underwater lake, this brine pool was discovered during the Gulf of Mexico 2017 expedition.\" \"Brine is denser than surrounding seawater because it contains more salt.\" \"Thus, it flows along the seafloor, often collecting in massive pools.\" https://oceanexplorer.noaa.gov/multimedia/daily-image-media-20200720/"
+  },
+  {
+    "id": "ea-ocean-heat",
+    "topic": "earth",
+    "visual": "thermometer",
+    "type": "predict",
+    "prompt": "Greenhouse gases trap extra heat in the climate system. Where has most of that heat gone?",
+    "options": [
+      "The air, which is why weather feels warmer",
+      "The ocean",
+      "Land and ice, which soak it up and melt"
+    ],
+    "correctIndex": 1,
+    "reveal": {},
+    "kicker": "The ocean. It has absorbed about 90% of the excess heat from planetary warming over the past century, because water has a high heat capacity and can store a lot of heat. The air we feel is a small share.",
+    "source": "NASA Science, Ocean Warming: \"About 90% of the excess heat from planetary warming over the past century has been absorbed by the ocean.\" \"Water has a high heat capacity, which means it can store a lot of heat.\" https://science.nasa.gov/earth/explore/earth-indicators/ocean-warming/"
+  },
+  {
+    "id": "ph-helium-never-freezes",
+    "topic": "physics",
+    "visual": "snowflake",
+    "type": "predict",
+    "prompt": "Cool helium at normal air pressure all the way toward absolute zero. What state does it end in?",
+    "options": [
+      "Solid, freezing a few degrees above absolute zero",
+      "Solid, freezing right at absolute zero",
+      "Liquid, at every temperature"
+    ],
+    "correctIndex": 2,
+    "reveal": {},
+    "kicker": "Liquid, all the way down. Helium atoms are so light and so weakly attracted that their zero-point jiggle shakes any crystal apart. It takes about 25 times air pressure to force it solid.",
+    "source": "Cazorla & Boronat, arXiv:0711.2968: \"helium is the only system that remains liquid under its own vapor pressure (P = 0) at zero temperature.\" \"With an external pressure of ~ 25 bar, the fluid at T = 0 crystallizes.\""
+  },
+  {
+    "id": "ph-negative-temperature",
+    "topic": "physics",
+    "visual": "thermometer",
+    "type": "predict",
+    "prompt": "Physicists have made a gas at a negative absolute temperature. Touching a gas at any positive temperature, it is:",
+    "options": [
+      "Colder than absolute zero",
+      "Neither, the minus sign is just a label",
+      "Hotter than any positive temperature"
+    ],
+    "correctIndex": 2,
+    "reveal": {},
+    "kicker": "Hotter than any positive temperature. Atoms in a system with a capped energy ceiling can pile into the top states, and heat flows out of that arrangement into everything else.",
+    "source": "Braun et al., Science 2013, arXiv:1211.0545: \"negative temperature states are hotter than positive temperature states, i.e. in thermal contact heat would flow from a negative to a positive temperature system.\""
+  },
+  {
+    "id": "ph-lead-battery-relativity",
+    "topic": "physics",
+    "visual": "bolt",
+    "type": "concept",
+    "hook": "Most of your car battery's voltage comes from Einstein.",
+    "body": "Lead is so heavy that its outer electrons race near the nucleus at a large fraction of light speed, which shifts their energies. Calculations show 1.7 to 1.8 volts of a lead-acid cell's 2.1 volts is this relativistic effect. Tin, lead's lighter cousin, gets far less of it, and no tin battery exists.",
+    "source": "Ahuja et al., Phys. Rev. Lett. 106, 018301 (2011), arXiv:1008.4872: \"1.7-1.8 V of this standard voltage arise from relativistic effects, mainly from PbO2 but also from PbSO4.\""
+  },
+  {
+    "id": "ph-proton-decay",
+    "topic": "physics",
+    "visual": "atom",
+    "type": "concept",
+    "hook": "Nobody has ever seen a proton die.",
+    "body": "A lone neutron lasts minutes, yet no proton has ever been caught decaying. Super-Kamiokande watched 50,000 tons of water for over two decades and found none, so one decay mode must take longer than 2.4 × 10^34 years, a trillion trillion times the age of the universe.",
+    "source": "Super-Kamiokande Collaboration, arXiv:2010.16098: \"No candidates have been found for p → e+ π 0 ... τ/B(p → e+ π 0) > 2.4 × 10^34 years at 90% confidence level.\" Age of universe 13.8 billion years."
+  },
+  {
+    "id": "ea-fundy-resonance",
+    "topic": "earth",
+    "visual": "waves",
+    "type": "predict",
+    "prompt": "Most coasts see tides of 1 to 2 meters. The Bay of Fundy gets up to 12. Why?",
+    "options": [
+      "The Moon pulls harder on it",
+      "Storm surges stack on every tide",
+      "The bay sloshes in time with the tide"
+    ],
+    "correctIndex": 2,
+    "reveal": {
+      "animation": "countUp",
+      "value": 12,
+      "unit": "m tidal range, at most"
+    },
+    "kicker": "The bay is just the right width and depth for water to slosh back and forth every 12 to 13 hours, the same beat as the tide. Each push arrives in step with the last, so the swing keeps growing.",
+    "source": "\"The geometry of the bay causes tidal resonance, which plays a key role in elevating tides.\" \"a tidal range up to 12 meters (38 feet)\". NASA Earth Observatory, science.nasa.gov/earth/earth-observatory/massive-muddy-tides-in-the-bay-of-fundy-145784/"
+  },
+  {
+    "id": "ea-seamount-count",
+    "topic": "earth",
+    "visual": "mountain",
+    "type": "predict",
+    "prompt": "How many underwater mountains rise at least 1,000 meters off the seafloor?",
+    "options": [
+      "About 1,000",
+      "About 10,000",
+      "More than 100,000"
+    ],
+    "correctIndex": 2,
+    "reveal": {
+      "animation": "countUp",
+      "value": 100000,
+      "unit": "seamounts, at least"
+    },
+    "kicker": "More than 100,000, and fewer than 0.1% have been studied. Each one deflects currents and gives animals a surface to settle on, so they work as oases of life in the open sea.",
+    "source": "\"the number of seamounts that are at least 1,000 meters high is thought to be greater than 100,000\"; \"less than one-tenth of a percent of the seamounts in the world have been explored.\" NOAA Ocean Exploration, oceanexplorer.noaa.gov/facts/seamounts.html"
+  },
+  {
+    "id": "ea-internal-waves",
+    "topic": "earth",
+    "visual": "waves",
+    "type": "concept",
+    "hook": "The tallest waves on Earth are hidden under a calm sea.",
+    "body": "The ocean is layered by density and salinity, so each layer can act like a separate fluid. Tides shoving water over seafloor ridges ripple the boundaries between layers, making internal waves hundreds of meters tall. At the surface a boat passenger would barely notice.",
+    "source": "\"Internal waves form because the ocean is layered.\" \"can be hundreds of meters tall and tens to hundreds of kilometers long.\" \"not expressed at the surface in different wave heights.\" NASA Earth Observatory, science.nasa.gov/earth/earth-observatory/waves-above-and-below-the-water-87519/"
+  },
+  {
+    "id": "sp-observable-radius",
+    "topic": "space",
+    "visual": "spiral",
+    "type": "predict",
+    "prompt": "The universe is 13.8 billion years old, so the oldest light we can see has traveled for 13.8 billion years. How far away is the matter that sent it, today?",
+    "options": [
+      "13.8 billion light-years",
+      "27.6 billion light-years, twice as far",
+      "About 46 billion light-years"
+    ],
+    "correctIndex": 2,
+    "reveal": {
+      "animation": "countUp",
+      "value": 46,
+      "unit": "billion light-years"
+    },
+    "kicker": "About 46 billion light-years. Space kept stretching while the light was in flight, so the matter that sent it was carried far beyond the distance the light itself covered.",
+    "source": "\"Currently observable light that has been travelling towards us since the beginning of the universe, was emitted from comoving positions that are now 46 Glyr from us.\" Davis & Lineweaver 2004, PASA 21, 97, arXiv:astro-ph/0310808. Age: Planck 2018, \"an age of 13.8 billion years,\" arXiv:1807.06209."
+  },
+  {
+    "id": "sp-faster-than-light-galaxies",
+    "topic": "space",
+    "visual": "spiral",
+    "type": "concept",
+    "hook": "Telescopes routinely see galaxies that are receding faster than light.",
+    "body": "The stretching of space adds up with distance, so far enough away the recession speed passes the speed of light. Those galaxies are at rest in their own neighborhoods, so nothing breaks special relativity, and their light still finds its way to us.",
+    "source": "\"We show that we can observe galaxies that have, and always have had, recession velocities greater than the speed of light.\" \"All galaxies at redshifts greater than z ~ 1.46 today are receding superluminally.\" Davis & Lineweaver 2004, PASA 21, 97, arXiv:astro-ph/0310808."
+  },
+  {
+    "id": "sp-neutrino-flood",
+    "topic": "space",
+    "visual": "sun",
+    "type": "concept",
+    "hook": "About 60 billion neutrinos from the Sun's core cross every fingernail-sized patch of you, each second.",
+    "body": "Fusion in the core releases neutrinos, and they barely interact with ordinary matter, so they stream out of the Sun and straight through us. Borexino, a 100-ton detector deep underground, catches only about 134 of the Sun's main-reaction (pp) neutrinos a day.",
+    "source": "Borexino measured a pp neutrino rate of 134 +/- 10 counts per day per 100 ton and a flux of (6.1 +/- 0.5) x 10^10 cm^-2 s^-1. Borexino Collaboration, \"Simultaneous precision spectroscopy of pp, 7Be, and pep solar neutrinos with Borexino Phase-II,\" Phys. Rev. D 100, 082004, arXiv:1707.09279."
+  },
+  {
+    "id": "sp-white-dwarf-freeze",
+    "topic": "space",
+    "visual": "star",
+    "type": "concept",
+    "hook": "Dead stars freeze solid, and the freezing keeps them warm for about a billion years.",
+    "body": "A white dwarf has no fusion left, so it only cools. Once cool enough, the carbon and oxygen ions in its core lock into a crystal, releasing latent heat the way freezing water does. Gaia data show white dwarfs piling up at this stage, stalled by that heat.",
+    "source": "\"...crystallization of the non-degenerate carbon and oxygen ions in the core, which releases a considerable amount of latent heat and delays the cooling process by about one billion years.\" \"...a pile-up in the cooling sequence of evolving white dwarfs within 100 parsecs of the Sun...\" Tremblay et al. 2019, Nature 565, 202, arXiv:1908.00370."
+  },
+  {
+    "id": "sp-pulsar-spin",
+    "topic": "space",
+    "visual": "star",
+    "type": "predict",
+    "prompt": "In 2006 astronomers found a neutron star that broke the spin record. How many times a second does it turn?",
+    "options": [
+      "About once a second, like a lighthouse",
+      "About 70 times a second, like a hummingbird's wings",
+      "716 times a second"
+    ],
+    "correctIndex": 2,
+    "reveal": {
+      "animation": "countUp",
+      "value": 716,
+      "unit": "turns every second"
+    },
+    "kicker": "716 times a second. It only holds together because it is tiny: at that spin its radius must be under 16 km, so its surface races at up to roughly a quarter of the speed of light.",
+    "source": "\"We have discovered a 716-Hz eclipsing binary radio pulsar in the globular cluster Terzan 5... It is the fastest-spinning neutron star ever found.\" \"If the pulsar has a mass less than 2 Msun, then its radius is constrained by the spin rate to be < 16 km.\" Hessels et al. 2006, Science 311, 1901, arXiv:astro-ph/0601337. Quarter of light speed: 2 pi x 16 km x 716 /s = 7.2e4 km/s = 0.24 c."
   }
 ]
