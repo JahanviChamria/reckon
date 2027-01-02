@@ -2418,5 +2418,14 @@
     },
     "kicker": "716 times a second. It only holds together because it is tiny: at that spin its radius must be under 16 km, so its surface races at up to roughly a quarter of the speed of light.",
     "source": "\"We have discovered a 716-Hz eclipsing binary radio pulsar in the globular cluster Terzan 5... It is the fastest-spinning neutron star ever found.\" \"If the pulsar has a mass less than 2 Msun, then its radius is constrained by the spin rate to be < 16 km.\" Hessels et al. 2006, Science 311, 1901, arXiv:astro-ph/0601337. Quarter of light speed: 2 pi x 16 km x 716 /s = 7.2e4 km/s = 0.24 c."
+  },
+  {
+    "id": "li-cable-bacteria",
+    "topic": "life",
+    "visual": "cell",
+    "type": "concept",
+    "hook": "Some bacteria are living power cables a centimeter long.",
+    "body": "Cable bacteria are multicellular filaments with a network of protein fibers running through their outer envelope. Electrons travel along those fibers for centimeters, and a single filament behaves like a semiconductor, moving charge about as well as many organic semiconductors used in electronics.",
+    "source": "Cable bacteria as long-range biological semiconductors, arXiv:1912.06224 (2019), https://arxiv.org/abs/1912.06224. Quantum-assisted electron transport in microbial protein wires across macroscopic distances, arXiv:2308.09560 (2023), https://arxiv.org/abs/2308.09560. Via preprint."
   }
 ]
